@@ -1,0 +1,6 @@
+{
+  "name": "Cömertler Halı ve Koltuk Yıkama",
+  "description": "Mahallenizin güvenilir esnafı: WhatsApp ve Telegram otomatik sipariş formu ile hızlı sipariş alma, takip ve ücretsiz kapıdan alım servisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
